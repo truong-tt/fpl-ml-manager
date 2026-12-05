@@ -1,44 +1,46 @@
-# GW14 Lineup
+# GW15 Lineup
 
-- **Bank:** £3.6m
+- **Bank:** £0.9m
 - **Hits:** 0
-- **Squad Value:** £96.4m
-- **XI Expected Points (incl. captain):** 62.5
+- **Squad Value:** £99.1m
+- **XI Expected Points (incl. captain):** 62.6
 
 ## Starting XI
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Trafford | LEE | GK | 5.1 | 7.42 | 31.05 |  |
-| Maatsen | AVL | DEF | 4.4 | 5.53 | 25.1 |  |
-| Justin | LEE | DEF | 4.6 | 6.0 | 28.53 |  |
-| Silva | BOU | DEF | 5.2 | 5.64 | 37.94 |  |
-| Hall | NEW | DEF | 5.1 | 5.93 | 36.52 |  |
-| Burn | NEW | DEF | 4.8 | 5.38 | 30.13 |  |
-| Wirtz | LIV | MID | 7.8 | 9.51 | 37.83 | (C) |
-| Szoboszlai | LIV | MID | 6.8 | 4.64 | 37.76 | (VC) |
-| Evanilson | BOU | FWD | 6.7 | 3.57 | 30.32 |  |
-| N.Jackson | AVL | FWD | 7.2 | 4.57 | 28.24 |  |
-| Haaland | MCI | FWD | 15.7 | 4.27 | 34.82 |  |
+| Verbruggen | BHA | GK | 4.8 | 5.98 | 36.95 |  |
+| De Cuyper | BHA | DEF | 5.6 | 6.2 | 38.27 |  |
+| Hume | SUN | DEF | 4.1 | 5.46 | 33.56 |  |
+| Hall | NEW | DEF | 5.1 | 4.73 | 31.65 |  |
+| Wirtz | LIV | MID | 7.9 | 5.29 | 36.6 | (VC) |
+| Groß | BHA | MID | 6.4 | 5.2 | 35.64 |  |
+| Rudoni | COV | MID | 5.0 | 3.46 | 24.05 |  |
+| Ødegaard | ARS | MID | 6.6 | 3.93 | 30.16 |  |
+| Szoboszlai | LIV | MID | 6.8 | 5.36 | 37.03 |  |
+| Haaland | MCI | FWD | 15.7 | 4.93 | 34.17 |  |
+| Isak | LIV | FWD | 9.5 | 12.09 | 38.12 | (C) |
 
 ## Bench
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Horníček | NEW | GK | 5.0 | 6.49 | 35.17 |  |
-| Ødegaard | ARS | MID | 6.6 | 3.24 | 29.57 |  |
-| Groß | BHA | MID | 6.4 | 3.26 | 34.15 |  |
-| Rudoni | COV | MID | 5.0 | 3.14 | 25.87 |  |
+| Horníček | NEW | GK | 5.0 | 4.07 | 29.44 |  |
+| Justin | LEE | DEF | 4.6 | 1.51 | 27.77 |  |
+| Silva | BOU | DEF | 5.2 | 2.59 | 36.91 |  |
+| Evanilson | BOU | FWD | 6.8 | 2.55 | 29.44 |  |
 
 ## Transfers
 
 | Out | In |
 | --- | --- |
-| Van Hecke | Szoboszlai |
-| Palmer | Silva |
+| Burn | Isak |
+| Trafford | De Cuyper |
+| Maatsen | Verbruggen |
+| N.Jackson | Hume |
 
 ## Chip Recommendations
 
-- **Triple Captain:** GW19 — Szoboszlai (+6.6 pts)
-- **Bench Boost:** GW15 (+17.4 pts)
-- **Wildcard:** hold (2 suggested transfers, 0 hits)
+- **Triple Captain:** GW15 — Isak (+7.1 pts)
+- **Bench Boost:** GW16 (+20.0 pts)
+- **Wildcard:** PLAY NOW (4 suggested transfers, 0 hits)
