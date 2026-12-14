@@ -1,43 +1,44 @@
-# GW15 Lineup
+# GW16 Lineup
 
-- **Bank:** £3.8m
+- **Bank:** £2.3m
 - **Hits:** 0
-- **Squad Value:** £96.2m
-- **XI Expected Points (incl. captain):** 68.1
+- **Squad Value:** £97.7m
+- **XI Expected Points (incl. captain):** 62.6
 
 ## Starting XI
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Verbruggen | BHA | GK | 4.9 | 6.82 | 33.6 |  |
-| De Cuyper | BHA | DEF | 5.7 | 5.78 | 31.16 |  |
-| Ajayi | HUL | DEF | 4.2 | 4.91 | 30.17 |  |
-| Hume | SUN | DEF | 4.1 | 3.98 | 28.19 |  |
-| Belloumi | HUL | MID | 5.1 | 4.52 | 31.31 |  |
-| Szoboszlai | LIV | MID | 6.9 | 5.44 | 35.86 |  |
-| Barnes | NEW | MID | 6.4 | 5.43 | 34.76 | (VC) |
-| Groß | BHA | MID | 6.3 | 5.28 | 36.23 |  |
-| Isak | LIV | FWD | 9.4 | 15.32 | 38.87 | (C) |
-| McBurnie | HUL | FWD | 5.6 | 5.33 | 36.65 |  |
-| Haaland | MCI | FWD | 15.8 | 5.29 | 37.8 |  |
+| Petrović | BOU | GK | 4.5 | 5.19 | 27.34 |  |
+| De Cuyper | BHA | DEF | 5.7 | 4.82 | 29.12 |  |
+| Hill | BOU | DEF | 5.9 | 5.5 | 30.21 |  |
+| Silva | BOU | DEF | 5.2 | 5.69 | 31.14 |  |
+| Hume | SUN | DEF | 4.1 | 5.28 | 26.9 |  |
+| Mukiele | SUN | DEF | 5.3 | 5.69 | 30.7 |  |
+| Ødegaard | ARS | MID | 6.6 | 4.78 | 34.58 |  |
+| Groß | BHA | MID | 6.3 | 5.13 | 36.45 | (VC) |
+| Szoboszlai | LIV | MID | 6.9 | 5.02 | 36.64 |  |
+| Isak | LIV | FWD | 9.3 | 10.74 | 36.83 | (C) |
+| Haaland | MCI | FWD | 15.8 | 4.77 | 37.94 |  |
 
 ## Bench
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Petrović | BOU | GK | 4.5 | 2.09 | 32.34 |  |
-| Silva | BOU | DEF | 5.2 | 2.34 | 33.67 |  |
-| Murillo | NFO | DEF | 5.5 | 3.61 | 33.46 |  |
-| Ødegaard | ARS | MID | 6.6 | 4.19 | 33.22 |  |
+| Verbruggen | BHA | GK | 4.9 | 5.11 | 29.88 |  |
+| Belloumi | HUL | MID | 5.1 | 2.71 | 30.18 |  |
+| Barnes | NEW | MID | 6.5 | 3.63 | 34.92 |  |
+| McBurnie | HUL | FWD | 5.6 | 2.11 | 32.69 |  |
 
 ## Transfers
 
 | Out | In |
 | --- | --- |
-| Wirtz | Belloumi |
+| Murillo | Hill |
+| Ajayi | Mukiele |
 
 ## Chip Recommendations
 
-- **Triple Captain:** GW15 — Isak (+9.3 pts)
-- **Bench Boost:** GW16 (+23.4 pts)
-- **Wildcard:** hold (1 suggested transfers, 0 hits)
+- **Triple Captain:** GW17 — Ødegaard (+7.1 pts)
+- **Bench Boost:** GW17 (+18.9 pts)
+- **Wildcard:** hold (2 suggested transfers, 0 hits)
