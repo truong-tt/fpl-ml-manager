@@ -1,8 +1,8 @@
 # GW16 Lineup
 
-- **Bank:** £0.8m
+- **Bank:** £0.5m
 - **Hits:** 0
-- **Squad Value:** £99.2m
+- **Squad Value:** £99.5m
 - **XI Expected Points (incl. captain):** 61.7
 
 ## Starting XI
@@ -26,7 +26,7 @@
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
 | Petrović | BOU | GK | 4.5 | 5.28 | 28.12 |  |
-| Belloumi | HUL | MID | 5.1 | 2.29 | 29.31 |  |
+| McGinn | AVL | MID | 5.4 | 3.91 | 34.76 |  |
 | Barnes | NEW | MID | 6.5 | 3.59 | 33.83 |  |
 | N.Jackson | AVL | FWD | 7.1 | 3.93 | 35.83 |  |
 
@@ -34,7 +34,7 @@
 
 | Out | In |
 | --- | --- |
-| McBurnie | N.Jackson |
+| Belloumi | McGinn |
 
 ## Chip Recommendations
 
