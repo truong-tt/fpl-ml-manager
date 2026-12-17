@@ -1,8 +1,8 @@
 # GW16 Lineup
 
-- **Bank:** £0.3m
+- **Bank:** £0.4m
 - **Hits:** 0
-- **Squad Value:** £99.7m
+- **Squad Value:** £99.6m
 - **XI Expected Points (incl. captain):** 62.4
 
 ## Starting XI
@@ -25,7 +25,7 @@
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Petrović | BOU | GK | 4.5 | 5.28 | 28.12 |  |
+| Walton | IPS | GK | 4.4 | 2.1 | 28.5 |  |
 | McGinn | AVL | MID | 5.4 | 3.91 | 34.76 |  |
 | Barnes | NEW | MID | 6.5 | 3.61 | 34.08 |  |
 | N.Jackson | AVL | FWD | 7.1 | 3.93 | 35.83 |  |
@@ -34,10 +34,10 @@
 
 | Out | In |
 | --- | --- |
-| Mukiele | Muharemović |
+| Petrović | Walton |
 
 ## Chip Recommendations
 
 - **Triple Captain:** GW19 — Groß (+6.5 pts)
-- **Bench Boost:** GW18 (+18.0 pts)
+- **Bench Boost:** GW18 (+19.8 pts)
 - **Wildcard:** hold (1 suggested transfers, 0 hits)
