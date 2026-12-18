@@ -1,9 +1,9 @@
 # GW16 Lineup
 
-- **Bank:** £4.0m
+- **Bank:** £2.9m
 - **Hits:** 0
-- **Squad Value:** £96.0m
-- **XI Expected Points (incl. captain):** 62.2
+- **Squad Value:** £97.1m
+- **XI Expected Points (incl. captain):** 63.2
 
 ## Starting XI
 
@@ -14,7 +14,7 @@
 | Hill | BOU | DEF | 5.9 | 5.4 | 32.78 |  |
 | Silva | BOU | DEF | 5.2 | 5.4 | 33.06 |  |
 | Muharemović | LEE | DEF | 5.4 | 6.05 | 32.51 |  |
-| Hume | SUN | DEF | 4.1 | 4.78 | 21.8 |  |
+| Jacquet | LIV | DEF | 5.2 | 5.78 | 34.66 |  |
 | Groß | BHA | MID | 6.3 | 10.43 | 37.78 | (C) |
 | Ødegaard | ARS | MID | 6.7 | 4.52 | 33.75 |  |
 | Szoboszlai | LIV | MID | 6.9 | 5.02 | 36.87 | (VC) |
@@ -34,7 +34,7 @@
 
 | Out | In |
 | --- | --- |
-| Isak | Barry |
+| Hume | Jacquet |
 
 ## Chip Recommendations
 
