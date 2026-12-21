@@ -1,43 +1,45 @@
 # GW17 Lineup
 
-- **Bank:** £6.5m
+- **Bank:** £3.3m
 - **Hits:** 0
-- **Squad Value:** £93.5m
-- **XI Expected Points (incl. captain):** 57.1
+- **Squad Value:** £96.7m
+- **XI Expected Points (incl. captain):** 56.6
 
 ## Starting XI
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Walton | IPS | GK | 4.4 | 5.65 | 31.77 |  |
-| O'Shea | IPS | DEF | 3.9 | 5.18 | 31.6 |  |
-| Davis | IPS | DEF | 3.9 | 4.15 | 27.12 |  |
-| Hall | NEW | DEF | 5.2 | 4.49 | 35.45 |  |
-| Ødegaard | ARS | MID | 6.7 | 10.42 | 34.21 | (C) |
-| Groß | BHA | MID | 6.4 | 5.0 | 38.04 |  |
-| Barnes | NEW | MID | 6.5 | 5.11 | 37.14 | (VC) |
-| McGinn | AVL | MID | 5.3 | 4.38 | 33.68 |  |
-| Barry | EVE | FWD | 5.7 | 5.1 | 32.4 |  |
-| N.Jackson | AVL | FWD | 7.1 | 3.73 | 34.35 |  |
-| Haaland | MCI | FWD | 15.9 | 3.86 | 36.93 |  |
+| Sels | NFO | GK | 4.9 | 5.42 | 29.75 |  |
+| Thiaw | NEW | DEF | 4.9 | 4.27 | 32.63 |  |
+| Murillo | NFO | DEF | 5.5 | 5.56 | 32.68 |  |
+| Hall | NEW | DEF | 5.2 | 4.49 | 33.88 |  |
+| Ødegaard | ARS | MID | 6.8 | 4.79 | 31.37 |  |
+| Barnes | NEW | MID | 6.5 | 10.23 | 37.62 | (C) |
+| McGinn | AVL | MID | 5.3 | 4.38 | 33.87 |  |
+| Groß | BHA | MID | 6.4 | 5.12 | 39.26 | (VC) |
+| Barry | EVE | FWD | 5.7 | 4.74 | 32.49 |  |
+| N.Jackson | AVL | FWD | 7.1 | 3.73 | 34.81 |  |
+| Haaland | MCI | FWD | 15.9 | 3.84 | 35.91 |  |
 
 ## Bench
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Verbruggen | BHA | GK | 4.9 | 2.58 | 28.95 |  |
-| Muharemović | LEE | DEF | 5.4 | 2.59 | 30.93 |  |
-| Jacquet | LIV | DEF | 5.3 | 2.51 | 32.6 |  |
+| Verbruggen | BHA | GK | 4.9 | 2.59 | 32.17 |  |
+| Muharemović | LEE | DEF | 5.4 | 2.59 | 31.04 |  |
+| Jacquet | LIV | DEF | 5.3 | 2.51 | 32.87 |  |
 | Szoboszlai | LIV | MID | 6.9 | 3.51 | 35.47 |  |
 
 ## Transfers
 
 | Out | In |
 | --- | --- |
-| De Cuyper | Hall |
+| O'Shea | Murillo |
+| Davis | Sels |
+| Walton | Thiaw |
 
 ## Chip Recommendations
 
-- **Triple Captain:** GW18 — Barnes (+6.5 pts)
-- **Bench Boost:** GW19 (+23.1 pts)
-- **Wildcard:** hold (1 suggested transfers, 0 hits)
+- **Triple Captain:** GW17 — Barnes (+6.5 pts)
+- **Bench Boost:** GW19 (+23.2 pts)
+- **Wildcard:** hold (3 suggested transfers, 0 hits)
