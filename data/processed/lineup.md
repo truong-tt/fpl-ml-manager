@@ -1,45 +1,41 @@
 # GW17 Lineup
 
-- **Bank:** £3.3m
+- **Bank:** £3.2m
 - **Hits:** 0
-- **Squad Value:** £96.7m
-- **XI Expected Points (incl. captain):** 56.6
+- **Squad Value:** £96.8m
+- **XI Expected Points (incl. captain):** 60.7
 
 ## Starting XI
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sels | NFO | GK | 4.9 | 5.42 | 29.75 |  |
-| Thiaw | NEW | DEF | 4.9 | 4.27 | 32.63 |  |
-| Murillo | NFO | DEF | 5.5 | 5.56 | 32.68 |  |
-| Hall | NEW | DEF | 5.2 | 4.49 | 33.88 |  |
-| Ødegaard | ARS | MID | 6.8 | 4.79 | 31.37 |  |
-| Barnes | NEW | MID | 6.5 | 10.23 | 37.62 | (C) |
-| McGinn | AVL | MID | 5.3 | 4.38 | 33.87 |  |
-| Groß | BHA | MID | 6.4 | 5.12 | 39.26 | (VC) |
-| Barry | EVE | FWD | 5.7 | 4.74 | 32.49 |  |
-| N.Jackson | AVL | FWD | 7.1 | 3.73 | 34.81 |  |
-| Haaland | MCI | FWD | 15.9 | 3.84 | 35.91 |  |
+| Sels | NFO | GK | 4.9 | 4.57 | 29.36 |  |
+| Thiaw | NEW | DEF | 4.9 | 4.49 | 36.82 |  |
+| Murillo | NFO | DEF | 5.5 | 5.2 | 33.75 |  |
+| Hall | NEW | DEF | 5.2 | 4.71 | 38.06 |  |
+| Groß | BHA | MID | 6.4 | 5.65 | 41.5 | (VC) |
+| Barnes | NEW | MID | 6.5 | 4.25 | 33.62 |  |
+| McGinn | AVL | MID | 5.3 | 4.89 | 37.7 |  |
+| Ødegaard | ARS | MID | 6.8 | 4.9 | 33.87 |  |
+| Barry | EVE | FWD | 5.7 | 3.88 | 26.57 |  |
+| Haaland | MCI | FWD | 15.9 | 4.93 | 45.41 |  |
+| N.Jackson | AVL | FWD | 7.1 | 13.23 | 44.44 | (C) |
 
 ## Bench
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Verbruggen | BHA | GK | 4.9 | 2.59 | 32.17 |  |
-| Muharemović | LEE | DEF | 5.4 | 2.59 | 31.04 |  |
-| Jacquet | LIV | DEF | 5.3 | 2.51 | 32.87 |  |
-| Szoboszlai | LIV | MID | 6.9 | 3.51 | 35.47 |  |
+| Verbruggen | BHA | GK | 5.0 | 2.67 | 32.48 |  |
+| Muharemović | LEE | DEF | 5.4 | 2.3 | 33.72 |  |
+| Jacquet | LIV | DEF | 5.3 | 2.21 | 31.78 |  |
+| Szoboszlai | LIV | MID | 6.9 | 3.53 | 35.07 |  |
 
 ## Transfers
 
-| Out | In |
-| --- | --- |
-| O'Shea | Murillo |
-| Davis | Sels |
-| Walton | Thiaw |
+_Hold — no transfer beats a 4-pt hit._
 
 ## Chip Recommendations
 
-- **Triple Captain:** GW17 — Barnes (+6.5 pts)
-- **Bench Boost:** GW19 (+23.2 pts)
-- **Wildcard:** hold (3 suggested transfers, 0 hits)
+- **Triple Captain:** GW19 — Haaland (+8.8 pts)
+- **Bench Boost:** GW19 (+23.1 pts)
+- **Wildcard:** hold (0 suggested transfers, 0 hits)
