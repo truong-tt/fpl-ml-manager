@@ -1,15 +1,15 @@
 # GW17 Lineup
 
-- **Bank:** £4.6m
+- **Bank:** £5.0m
 - **Hits:** 0
-- **Squad Value:** £95.4m
-- **XI Expected Points (incl. captain):** 61.1
+- **Squad Value:** £95.0m
+- **XI Expected Points (incl. captain):** 62.1
 
 ## Starting XI
 
 | Name | Team | Pos | Price | XP(1) | XP(H) | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sels | NFO | GK | 4.9 | 4.57 | 29.36 |  |
+| Kinsky | TOT | GK | 4.5 | 5.55 | 31.14 |  |
 | Thiaw | NEW | DEF | 4.9 | 4.49 | 36.82 |  |
 | Hall | NEW | DEF | 5.2 | 4.71 | 38.06 |  |
 | Murillo | NFO | DEF | 5.5 | 5.2 | 33.75 |  |
@@ -34,7 +34,7 @@
 
 | Out | In |
 | --- | --- |
-| Barnes | Gomez |
+| Sels | Kinsky |
 
 ## Chip Recommendations
 
