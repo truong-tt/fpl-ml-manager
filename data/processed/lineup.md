@@ -1,8 +1,8 @@
 # GW17 Lineup
 
-- **Bank:** £5.0m
+- **Bank:** £4.2m
 - **Hits:** 0
-- **Squad Value:** £95.0m
+- **Squad Value:** £95.8m
 - **XI Expected Points (incl. captain):** 63.5
 
 ## Starting XI
@@ -28,16 +28,16 @@
 | Verbruggen | BHA | GK | 5.0 | 2.54 | 32.16 |  |
 | Muharemović | LEE | DEF | 5.5 | 2.3 | 33.72 |  |
 | Szoboszlai | LIV | MID | 6.9 | 3.53 | 35.07 |  |
-| Barry | EVE | FWD | 5.7 | 3.88 | 26.57 |  |
+| Calvert-Lewin | LEE | FWD | 6.5 | 3.9 | 36.79 |  |
 
 ## Transfers
 
 | Out | In |
 | --- | --- |
-| Jacquet | Pedro Porro |
+| Barry | Calvert-Lewin |
 
 ## Chip Recommendations
 
 - **Triple Captain:** GW19 — Haaland (+8.6 pts)
-- **Bench Boost:** GW19 (+19.2 pts)
+- **Bench Boost:** GW19 (+21.4 pts)
 - **Wildcard:** hold (1 suggested transfers, 0 hits)
